@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>SNJfit | Mobile Lab</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <h1 class="logo">SNJ<span>FIT</span></h1>
+            <button class="add-btn" onclick="toggleAddModal()">+ ДОБАВИТЬ</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <nav class="filters" id="folder-list"></nav>
+        <main class="grid" id="main-grid"></main>
+    </div>
+
+    <div class="modal-overlay" id="add-modal">
+        <div class="modal-content">
+            <h2>ДОБАВИТЬ ТРЕНИРОВКУ</h2>
+            <input type="text" id="inp-name" placeholder="Название (напр. Пресс)">
+            <input type="text" id="inp-link" placeholder="Ссылка на YouTube / Shorts">
+            <input type="text" id="inp-folder" placeholder="Папка (напр. Кардио)">
+            <textarea id="inp-desc" placeholder="Описание"></textarea>
+            <button class="save-btn" onclick="addNewWorkout()">СОХРАНИТЬ</button>
+            <button class="cancel-btn" onclick="toggleAddModal()">ОТМЕНА</button>
+        </div>
+    </div>
+
+    <div class="sheet-overlay" id="overlay" onclick="closeSheet()"></div>
+    <div class="bottom-sheet" id="sheet">
+        <div class="handle"></div>
+        <div id="video-content"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
